@@ -1,0 +1,10 @@
+body {
+  margin: 0;
+}
+
+.Polaris-Button--toneCritical:is(.Polaris-Button--variantPrimary) {
+  --p-color-bg-fill-critical: #ED4D2D !important;
+  --p-color-bg-fill-critical-hover: #D64225 !important;
+  --p-color-bg-fill-critical-active: #BF3C22 !important;
+  --p-color-bg-fill-critical-selected: #BF3C22 !important;
+}
